@@ -1,0 +1,9 @@
+{
+  "name": "node-watch-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "node-watch": "cli.js"
+  }
+}

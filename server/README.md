@@ -19,3 +19,19 @@ Data resets on every restart.
 | --- | --- |
 | `npm run dev` | Start and restart on file changes |
 | `npm start` | Start without file watching |
+
+## Idea resource
+
+Base path: `/api/ideas`
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `id` | number | Set by the model |
+| `title` | string | |
+| `description` | string | |
+| `category` | string | Defaults to `personal` |
+| `priority` | string | `low`, `medium` (default) or `high` |
+| `status` | string | `new` (default), `in-progress` or `done` |
+| `createdAt` | string | ISO 8601 date, set by the model |
+
+Errors are returned as `{ "error": "message" }`.
